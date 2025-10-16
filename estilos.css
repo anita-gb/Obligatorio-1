@@ -1,0 +1,441 @@
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Oswald", sans-serif;
+  text-decoration: none;
+  scroll-behavior: smooth;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+header {
+  background-color: black;
+  padding: 1em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#fondo {
+  background-image: url(img/fondo.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding-bottom: 5em;
+}
+
+#logo {
+  width: 70px;
+}
+
+nav {
+  display: none;
+}
+
+#derecha {
+  display: none;
+}
+
+#carrito {
+  display: none;
+  margin-left: 1em;
+}
+
+#hamburguesa {
+  width: 28px;
+  margin: 0.5em;
+}
+
+#seccion1 {
+  margin: auto;
+  width: 90%;
+  max-width: 700px;
+}
+
+#textos {
+  margin-top: 20em;
+}
+
+h1 {
+  font-size: 4em;
+  margin-bottom: 0.2em;
+  color: #e8e787;
+}
+
+#seccion1 p {
+  color: white;
+  font-weight: 400;
+}
+
+p {
+  color: black;
+  font-weight: 300;
+  font-size: 1.2em;
+  width: 300px;
+  max-width: 100%;
+  line-height: 1.2em;
+  margin-bottom: 1.8em;
+}
+
+#seccion1 a {
+  background-color: black;
+  color: #e8e787;
+  font-size: 1.1em;
+  border-radius: 30px;
+  padding: 0.5em 1em;
+  transition: 0.3s;
+}
+
+#seccion1 a:hover {
+  background-color: #e8e787;
+  color: black;
+}
+
+article img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.contenedor {
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 90%;
+}
+
+#running {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6%;
+  margin-bottom: 1em;
+}
+
+#running .ultimo_r {
+  display: none;
+}
+
+#running img {
+  border-radius: 10px 10px 0 0;
+}
+
+#running article {
+  max-width: 47%;
+  flex-basis: 47%;
+  flex-grow: 1;
+  padding: 0.7em;
+  margin-bottom: 0;
+}
+
+#running .quinto {
+  max-width: 100%;
+  flex-basis: 100%;
+}
+
+#running h2 {
+  margin: 1em 0 1em 0;
+  font-size: 2em;
+  font-weight: bold;
+  flex-basis: 100%;
+}
+
+#running article p {
+  font-size: 0.9em;
+  line-height: 1.4em;
+  margin-top: 0.6em;
+}
+
+#running article a {
+  background-color: black;
+  color: white;
+  font-size: 1em;
+  border-radius: 30px;
+  padding: 0.3em 0.9em;
+}
+
+#running article a:hover {
+  background-color: #c2c064;
+  color: black;
+  font-weight: 500;
+}
+
+#fotost img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+#training {
+  background-color: #c2c064;
+  width: 100%;
+  padding: 3em;
+  margin: 0 auto;
+  margin-top: 4em;
+}
+
+#training h2 {
+  margin: 0.5em 0 1em 0;
+  font-size: 2em;
+  font-weight: bold;
+}
+
+#img_lifestyle {
+  display: none;
+}
+
+.cajalife {
+  display: none;
+}
+
+#lifestyle {
+  margin-top: 4em;
+  margin-bottom: 7em;
+  width: 90%;
+  margin: 0 auto;
+}
+
+#lifestyle article {
+  background-color: white;
+  padding: 0.5em;
+  margin-bottom: 1.4em;
+  box-shadow: 0px 4px 15px 3px rgba(0, 0, 0, 0.1);
+  border-radius: 7px;
+}
+
+#lifestyle h2 {
+  margin: 0.5em 0 1em 0;
+  font-size: 2em;
+  font-weight: bold;
+}
+
+#lifestyle h3 {
+  font-size: 1.5em;
+  color: rgb(54, 54, 54);
+  font-weight: 800;
+}
+
+#lifestyle p {
+  color: rgb(69, 69, 69);
+  font-weight: 400;
+  margin-top: 0.5em;
+  width: 100%;
+}
+
+footer {
+  background-color: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+}
+
+footer a {
+  color: white;
+  letter-spacing: 1px;
+}
+
+footer img {
+  margin: 4px;
+}
+
+#creditos {
+  background-color: #c2c064;
+  display: flex;
+  flex-direction: column;
+  padding: 2em;
+}
+
+#creditos h1 {
+  color: #f5f3a1;
+}
+
+#creditos a {
+  color: black;
+  letter-spacing: 1px;
+  font-size: 1em;
+  margin-bottom: 0.7em;
+}
+
+/* diseño para tablet */
+@media (min-width: 768px) {
+  #hamburguesa {
+    display: none;
+  }
+
+  nav {
+    display: block;
+  }
+
+  #prendido {
+    background-color: #e8e787;
+    color: black;
+  }
+
+  nav a {
+    color: white;
+    font-weight: bold;
+    padding: 5px;
+    margin: 0 0.3em;
+    border-radius: 0 5px 0 5px;
+    transition: 0.3s;
+  }
+
+  nav a:hover {
+    background-color: white;
+    color: black;
+  }
+
+  #carrito {
+    display: block;
+  }
+
+  #derecha {
+    display: flex;
+    justify-content: flex-start;
+  }
+
+  #textos {
+    margin-top: 10em;
+    font-size: 1.2em;
+  }
+
+  #running {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+  }
+
+  /* para que esten 3 en una fila */
+  #running article {
+    flex-basis: 31%;
+    max-width: 31%;
+  }
+
+  /* el 5to ocupa 2 lugares */
+  #running .quinto {
+    flex-basis: 47%;
+    max-width: 65.5%;
+  }
+
+  #fotost {
+    display: flex;
+    justify-content: center;
+    gap: 0.7em;
+  }
+
+  #fotost img {
+    height: 200px;
+  }
+
+  .cajalife {
+    display: block;
+  }
+
+  #lifestyle {
+    margin-top: 0;
+    margin-bottom: 3em;
+  }
+
+  .contenedor_chico {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+  
+  #lifestyle h2 {
+    flex-basis: 100%;
+    margin-bottom: 0.5em;
+  }
+
+  #lifestyle article {
+    flex-basis: 31%;
+    flex-grow: 1;
+  }
+
+  #lifestyle #caja5 {
+    flex-basis: 65%;
+    flex-grow: 1;
+  }
+}
+
+/* diseño para escritorio */
+@media (min-width: 1200px) {
+  #derecha {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-grow: 1;
+  }
+
+  nav {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+  }
+
+  #seccion1 {
+    max-width: 850px;
+  }
+
+  p {
+    width: 550px;
+  }
+
+  #textos {
+    font-size: 1.3em;
+  }
+
+  #running .ultimo_r {
+    display: block;
+  }
+
+  #running article {
+    flex-basis: 23%;
+    max-width: 23%;
+  }
+
+  /* el 5to y 6to ocupan 50/50 cada uno */
+  #running .quinto,
+  #running .ultimo_r {
+    flex-basis: 48.5%;
+    max-width: 48.5%;
+  }
+
+  #training h2 {
+    display: flex;
+    justify-content: center;
+  }
+
+  #img_lifestyle {
+    margin-bottom: 2em;
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+  }
+
+  #lifestyle h2{
+    display: flex;
+    justify-content: center;
+    margin: 0.3em;
+    font-size: 2em;
+    font-weight: bold;
+  }
+
+  #lifestyle {
+    width: 100%;
+}
+
+  .contenedor_chico {
+    width: 70%;
+  }
+}
